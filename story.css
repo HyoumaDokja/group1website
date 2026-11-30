@@ -1,9 +1,0 @@
-.story { display: grid; grid-template-columns: 5fr 6fr; gap: 4rem; align-items: center; }
-.story-img img { width: 100%; aspect-ratio: 1; background: var(--terracotta); }
-.story-text p { margin-top: 1.4rem; }
-
-.pillars { display: grid; gap: 1.2rem; margin-top: 2.5rem; }
-.pillars div { padding-left: 1.2rem; border-left: 2px solid var(--terracotta); }
-.pillars dt { font: 500 1.25rem var(--serif); }
-
-@media (max-width: 800px) { .story { grid-template-columns: 1fr; } }
