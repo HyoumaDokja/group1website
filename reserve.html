@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve a Table | TasteLocal</title>
+  <meta name="description" content="TasteLocal serves authentic Filipino cuisine. A taste of home, beautifully served.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/reserve.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="index.html">Taste<span>Local</span></a>
+  <input type="checkbox" id="nav-toggle" class="hidden">
+  <label for="nav-toggle" class="menu-button">Menu</label>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Our Menu</a></li>
+      <li><a href="story.html">Our Story</a></li>
+      <li><a href="visit.html">Visit Us</a></li>
+    </ul>
+    <a class="btn btn-gold" href="reserve.html">Reserve</a>
+    <a href="cart.html">Bag (3)</a>
+  </nav>
+</header>
+
+<main>
+<section class="section reserve">
+  <div>
+    <h1>Reserve a table</h1>
+    <p>Tell us when you are coming and what to prepare. We will confirm by email. This demo form does not store or send submissions until connected to a backend.</p>
+  </div>
+  <form class="form" action="thanks.html" method="get">
+    <div class="field"><label for="name">Full name</label><input id="name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
+    <div class="field"><label for="guests">Guests</label>
+      <select id="guests" name="guests" required><option value="" hidden>Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></div>
+    <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+    <div class="field"><label for="time">Time</label><input id="time" name="time" type="time" min="11:00" max="21:00" required></div>
+    <div class="field full"><label for="notes">Special requests</label><textarea id="notes" name="notes" rows="3"></textarea></div>
+    <button class="btn btn-green full" type="submit">Request reservation</button>
+  </form>
+</section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html">Taste<span>Local</span></a>
+  <p>A taste of home, beautifully served.</p>
+  <p>TasteLocal. MAY BITAW KASI MAY TASTE!</p>
+</footer>
+
+</body>
+</html>

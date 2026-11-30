@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Menu | TasteLocal</title>
+  <meta name="description" content="TasteLocal serves authentic Filipino cuisine. A taste of home, beautifully served.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="index.html">Taste<span>Local</span></a>
+  <input type="checkbox" id="nav-toggle" class="hidden">
+  <label for="nav-toggle" class="menu-button">Menu</label>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" aria-current="page">Our Menu</a></li>
+      <li><a href="story.html">Our Story</a></li>
+      <li><a href="visit.html">Visit Us</a></li>
+    </ul>
+    <a class="btn btn-gold" href="reserve.html">Reserve</a>
+    <a href="cart.html">Bag (3)</a>
+  </nav>
+</header>
+
+<main>
+<section class="section menu">
+  <h1>Our menu</h1>
+  <p>Order from our signature plates or the full kitchen. Prices are in Philippine pesos.</p>
+
+  <fieldset class="filters">
+    <legend class="hidden">Menu categories</legend>
+    <label><input type="radio" name="filter" id="f-all" class="hidden" checked>All</label>
+    <label><input type="radio" name="filter" id="f-best" class="hidden">Best Sellers</label>
+    <label><input type="radio" name="filter" id="f-main" class="hidden">Main Courses</label>
+    <label><input type="radio" name="filter" id="f-rice" class="hidden">Rice Meals</label>
+    <label><input type="radio" name="filter" id="f-snack" class="hidden">Snacks</label>
+    <label><input type="radio" name="filter" id="f-dessert" class="hidden">Desserts</label>
+  </fieldset>
+
+  <div class="cards">
+    <article class="card" data-cat="best main">
+      <img src="images/food 2.webp" alt="Chicken and pork adobo glazed in soy and vinegar" loading="lazy">
+      <h3>Adobo</h3>
+      <p>Chicken and pork braised slowly in cane vinegar, soy and garlic until glossy.</p>
+      <p class="price">₱100</p>
+      <a class="btn btn-line" href="cart.html">Add to Cart</a>
+    </article>
+    <article class="card" data-cat="best main">
+      <img src="images/food 3.jfif" alt="Crispy kare-kare in peanut sauce with vegetables" loading="lazy">
+      <h3>Crispy Kare-Kare</h3>
+      <p>Crackling oxtail, ground peanut sauce, banana blossom, house bagoong.</p>
+      <p class="price">₱150</p>
+      <a class="btn btn-line" href="cart.html">Add to Cart</a>
+    </article>
+    <article class="card" data-cat="main">
+      <img src="images/food 4.webp" alt="Steaming bowl of pork sinigang with tamarind broth" loading="lazy">
+      <h3>Sinigang</h3>
+      <p>Sour tamarind broth, pork belly, kangkong and radish.</p>
+      <p class="price">₱80</p>
+      <a class="btn btn-line" href="cart.html">Add to Cart</a>
+    </article>
+    <article class="card" data-cat="best rice">
+      <img src="images/food 5.jpg" alt="Sizzling pork sisig topped with an egg" loading="lazy">
+      <h3>Sisig</h3>
+      <p>Chopped pork cheek on a sizzling plate, calamansi, chili, egg.</p>
+      <p class="price">₱120</p>
+      <a class="btn btn-line" href="cart.html">Add to Cart</a>
+    </article>
+    <article class="card" data-cat="rice snack">
+      <img src="images/food 6.jfif" alt="Sliced lechon kawali with liver sauce" loading="lazy">
+      <h3>Lechon Kawali</h3>
+      <p>Pork belly boiled, then fried until the skin shatters. Liver sauce on the side.</p>
+      <p class="price">₱150</p>
+      <a class="btn btn-line" href="cart.html">Add to Cart</a>
+    </article>
+    <article class="card" data-cat="dessert">
+      <img src="images/food 8.jpg" alt="Tall glass of halo-halo with ube, leche flan and shaved ice" loading="lazy">
+      <h3>Halo-Halo</h3>
+      <p>Shaved ice, ube halaya, leche flan, sweet beans, coconut and milk.</p>
+      <p class="price">₱85</p>
+      <a class="btn btn-line" href="cart.html">Add to Cart</a>
+    </article>
+  </div>
+
+  <h2>More from the kitchen</h2>
+  <ul class="rows">
+    <li class="row" data-cat="main">
+      <img src="https://curiousflavors.com/wp-content/uploads/2023/12/Untitled-design-2.png" alt="Bicol Express" loading="lazy">
+      <div><h3>Bicol Express</h3><p>Pork in coconut milk and long green chili.</p></div>
+      <span class="price">₱50</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Bicol Express to cart">Add</a>
+    </li>
+    <li class="row" data-cat="main">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFKmdv8ZR9_6lOSAqV5deSF3mVNlZfjTZdKPctRRcjXP_CaHNPF0czRCvV&s=10" alt="Kinilaw na Tanigue" loading="lazy">
+      <div><h3>Kinilaw na Tanigue</h3><p>Fresh tuna cured in vinegar, ginger and calamansi.</p></div>
+      <span class="price">₱50</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Kinilaw na Tanigue to cart">Add</a>
+    </li>
+    <li class="row" data-cat="rice">
+      <img src="https://foodandjourneys.net/wp-content/uploads/2021/08/Tapsilog-Recipe-PIC4.jpg" alt="Tapsilog" loading="lazy">
+      <div><h3>Tapsilog</h3><p>Cured beef, garlic rice, fried egg.</p></div>
+      <span class="price">₱50</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Tapsilog to cart">Add</a>
+    </li>
+    <li class="row" data-cat="rice">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPzVpCJOdVPOs8tCX-RvCjmCxIz6qRmi6sNfi32EXxV8h36HGlwV6yf2T4&s=10" alt="Chicken Inasal set" loading="lazy">
+      <div><h3>Chicken Inasal set</h3><p>Lemongrass-marinated chicken grilled over charcoal, with rice.</p></div>
+      <span class="price">₱120</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Chicken Inasal set to cart">Add</a>
+    </li>
+    <li class="row" data-cat="snack">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoe4ocsy0Eb3oWv2qVeOUglLgW7sP2wZG4oxJioNvtn8m8z9YysjNUbmvw&s=10" alt="Lumpiang Shanghai" loading="lazy">
+      <div><h3>Lumpiang Shanghai</h3><p>Crisp pork spring rolls with sweet chili dip.</p></div>
+      <span class="price">₱20</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Lumpiang Shanghai to cart">Add</a>
+    </li>
+    <li class="row" data-cat="snack">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfUTtvd7xjpFy8KBuBoX7yY_BCjFwKzrGr5du6pURPliHH1ogRJNf0nq7X&s=10" alt="Pancit Palabok" loading="lazy">
+      <div><h3>Pancit Palabok</h3><p>Rice noodles in shrimp sauce, chicharron and egg.</p></div>
+      <span class="price">₱60</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Pancit Palabok to cart">Add</a>
+    </li>
+    <li class="row" data-cat="snack">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgcZ1Zg95jUMyj4gJaU6VeUXs51snrSyVHnTonOUDc8RNfPcnrF1fDhqA&s=10" alt="Turon with langka" loading="lazy">
+      <div><h3>Turon with langka</h3><p>Banana and jackfruit in a caramelized wrapper.</p></div>
+      <span class="price">₱10</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Turon with langka to cart">Add</a>
+    </li>
+    <li class="row" data-cat="dessert">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYs5qtD55n9do2er-s5bhCP3Gbe2qUd0dRTc0g1R1_bclYYWnfjeuexj1f&s=10" alt="Leche Flan" loading="lazy">
+      <div><h3>Leche Flan</h3><p>Silky caramel custard, slow steamed.</p></div>
+      <span class="price">₱30</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Leche Flan to cart">Add</a>
+    </li>
+    <li class="row" data-cat="dessert">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTduaANdx86rpw1Uu8p8528ZZ9Dz0-Dl7-28zUZia-08tmaJDXOsriMZorj&s=10" alt="Buko Pandan" loading="lazy">
+      <div><h3>Buko Pandan</h3><p>Young coconut, pandan jelly and cream.</p></div>
+      <span class="price">₱15</span>
+      <a class="btn btn-line" href="cart.html" aria-label="Add Buko Pandan to cart">Add</a>
+    </li>
+  </ul>
+</section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html">Taste<span>Local</span></a>
+  <p>A taste of home, beautifully served.</p>
+  <p>TasteLocal. MAY BITAW KASI MAY TASTE!</p>
+</footer>
+
+</body>
+</html>
