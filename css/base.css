@@ -1,0 +1,50 @@
+/* Colors, fonts and basic elements used on every page */
+:root {
+  --ivory: #F8F5EE;
+  --green: #183D32;
+  --charcoal: #252722;
+  --terracotta: #B66B4B;
+  --gold: #C5A46D;
+  --line: rgba(37, 39, 34, 0.16);
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Figtree", system-ui, sans-serif;
+  --side: clamp(1.25rem, 5vw, 5rem);
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  font: 1.0625rem/1.65 var(--sans);
+  color: var(--charcoal);
+  background: var(--ivory);
+}
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; }
+h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+
+img { display: block; max-width: 100%; object-fit: cover; }
+a { color: inherit; }
+ul { list-style: none; padding: 0; }
+
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* Hidden on screen, still usable by keyboard and screen readers */
+.hidden { position: absolute; opacity: 0; width: 1px; height: 1px; overflow: hidden; }
+
+.section { padding: clamp(3rem, 7vw, 6rem) var(--side); }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border: 1px solid transparent;
+  font: 600 0.95rem var(--sans);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: var(--terracotta); color: var(--ivory); }
+.btn-gold  { background: var(--gold); color: var(--charcoal); }
+.btn-green { background: var(--green); color: var(--ivory); }
+.btn-line  { border-color: var(--green); color: var(--green); }
+.btn-light { border-color: var(--ivory); color: var(--ivory); }

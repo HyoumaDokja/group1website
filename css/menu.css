@@ -1,0 +1,38 @@
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 2rem 0; padding: 0; border: 0; }
+.filters label { cursor: pointer; font-weight: 500; border-bottom: 2px solid transparent; }
+.filters label:has(:checked) { border-color: var(--green); color: var(--green); }
+.filters label:has(:focus-visible) { outline: 2px solid var(--gold); }
+
+/* Filtering: hide every dish that is not in the selected category */
+.menu:has(#f-best:checked)    [data-cat]:not([data-cat~="best"]),
+.menu:has(#f-main:checked)    [data-cat]:not([data-cat~="main"]),
+.menu:has(#f-rice:checked)    [data-cat]:not([data-cat~="rice"]),
+.menu:has(#f-snack:checked)   [data-cat]:not([data-cat~="snack"]),
+.menu:has(#f-dessert:checked) [data-cat]:not([data-cat~="dessert"]) { display: none; }
+
+/* Signature dishes */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr)); gap: 2.5rem 2rem; }
+.card { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+.card img { width: 100%; aspect-ratio: 4 / 3; background: var(--green); }
+.card .btn { margin-top: auto; }
+.price { font: 500 1.25rem var(--serif); color: var(--terracotta); }
+
+/* More from the kitchen */
+.menu h2 { margin: 4rem 0 1.5rem; }
+.rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(28rem, 100%), 1fr)); column-gap: 3rem; }
+.row {
+  display: grid;
+  grid-template-columns: 5rem 1fr auto auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+.row img { width: 5rem; height: 5rem; background: var(--green); }
+.row p { font-size: 0.95rem; }
+
+@media (max-width: 540px) {
+  .row { grid-template-columns: 4rem 1fr auto; }
+  .row img { width: 4rem; height: 4rem; }
+  .row .btn { grid-column: 2; justify-self: start; }
+}
